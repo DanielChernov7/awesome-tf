@@ -371,6 +371,7 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 - [terraform-provider-nemo](https://github.com/sntns/terraform-provider-nemo) - Deploys applications made of containers on Docker hosts, with Compose or Swarm, as versioned bundles built from compose files. Terraform + OpenTofu.
 - [terraform-provider-netcup](https://github.com/hornc-greedy/terraform-provider-netcup) - Terraform provider for netcup: DNS on CCP and CloudDNS, and existing servers via the SCP REST API.
 - [terraform-provider-swarm](https://github.com/sntns/terraform-provider-swarm) - Inits or adopts a Docker Swarm cluster and keeps its nodes' roles, labels and availability. Terraform + OpenTofu.
+- [terraform-provider-nocthost](https://github.com/DanielChernov7/terraform-provider-nocthost) - Provider for NoctHost: orders servers on several clouds from one prepaid balance. :heavy_dollar_sign:
 
 ## Testing
 
